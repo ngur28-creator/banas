@@ -1,0 +1,1 @@
+import YZGAMEConfig from"./YZGAME.js";const gameConfig={YZGAME:YZGAMEConfig};export default gameConfig;
